@@ -1,6 +1,6 @@
 cask "hyssop" do
-  version "0.1.0"
-  sha256 "eea4f3f76116cea4448e5eb63a9a7177c36054effa5bd8eef4b742ea498b6d61"
+  version "0.1.1"
+  sha256 "b52e74d6ab880263b8ed744d8b2af99852a5fafdb4af9b881e76e991248fae04"
 
   url "https://github.com/nathanhoulamy/hyssop/releases/download/v#{version}/Hyssop-#{version}.dmg"
   name "Hyssop"
