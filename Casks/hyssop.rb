@@ -1,12 +1,13 @@
 cask "hyssop" do
-  version "0.1.2"
-  sha256 "4c7d7ac858b97faa6d4b8cebf563fd89d72d5e3ff6f7a603153a52c640abd908"
+  version "0.1.3"
+  sha256 "11d9880602e7a5122c4c020a480793da10512cd7b26e747ef642e0e4f59a2833"
 
   url "https://github.com/nathanhoulamy/hyssop/releases/download/v#{version}/Hyssop-#{version}.dmg"
   name "Hyssop"
   desc "Keyboard-driven PDF reader with Vim motions"
   homepage "https://github.com/nathanhoulamy/hyssop"
 
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :sequoia
 
@@ -22,6 +23,6 @@ cask "hyssop" do
     One more step: Hyssop isn't notarized by Apple, so macOS blocks it the first time.
       1. Open Hyssop and close the warning.
       2. Go to System Settings > Privacy & Security and click "Open Anyway".
-    You may have to do this again after an update.
+    You may have to do this again after "brew upgrade", but not after Check for Updates in Hyssop.
   EOS
 end
